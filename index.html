@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Klausurbasiertes Lerntool</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Lerntool</div>
+    <nav class="topnav">
+      <button class="ghost" id="btnHome">Klausuren</button>
+      <button class="ghost" id="btnExportKlausurHeader" title="Exportiert die aktuell geöffnete Klausur (ohne Fortschritt)" hidden>Export</button>
+      <label class="fileBtn" id="lblImport" hidden>
+        Import
+        <input type="file" id="fileImport" accept="application/json" />
+      </label>
+      <button class="ghost danger" id="btnResetApp" title="Löscht lokale App-Daten">Reset</button>
+      <span class="pill" id="userPill" title="Aktiver Nutzer"></span>
+    </nav>
+  </header>
+
+  <main class="wrap" id="app"></main>
+
+  <dialog id="dlg"></dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
